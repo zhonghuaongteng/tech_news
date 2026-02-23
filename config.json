@@ -1,0 +1,6 @@
+{
+  "hot_search_api": "https://apis.tianapi.com/sicprobe/index",
+  "hot_search_api_key": "YOUR_TIANAPI_KEY_HERE",
+  "max_topics": 10,
+  "output_dir": "./output"
+}
